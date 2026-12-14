@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./Sachin%20Tambre%20Full%20Stack%20Developer%20Banner.png" width="100%" alt="Sachin Tambre - Full Stack Developer" />
+</div>
+
 # 👋 Hi, I'm Sachin Tambre
 
 <div align="center">
