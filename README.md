@@ -102,6 +102,24 @@ A React-based text utility application designed to provide useful text transform
 [![View TextUtil-React](https://img.shields.io/badge/View_Project-TextUtil--React-2ea44f?style=for-the-badge&logo=github)](https://github.com/sachintambre/TextUtil-React)
 
 ---
+## ☕ Additional Technical Knowledge
+
+Alongside my full-stack development experience, I have gained knowledge in enterprise application development and database technologies.
+
+**Java Ecosystem**
+- Java
+- Advanced JDBC
+- Hibernate
+- Spring Boot
+
+**Microsoft Technologies**
+- .NET
+
+**Database Technologies**
+- MySQL
+- MongoDB
+
+Currently expanding my knowledge and exploring opportunities to build applications using these technologies.
 
 ## 📊 GitHub Statistics
 
