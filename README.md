@@ -34,19 +34,27 @@ Building practical, responsive and user-friendly web applications.
 
 <div align="center">
 
-### Frontend
+### Frontend Development
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react" />
 
-### Backend
+### Java & Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,nodejs,express,dotnet" />
 
-### Tools
+### Database Technologies
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+
+### Development Tools
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 </div>
+
+**Additional Knowledge:** Advanced JDBC and database connectivity.
+
+
 
 ---
 
