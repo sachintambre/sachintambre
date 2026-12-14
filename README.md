@@ -27,15 +27,18 @@ Building practical, responsive and user-friendly web applications.
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- 👨‍💻 I'm a developer interested in building modern web applications.
-- 🌱 Currently exploring and improving my full-stack development skills.
-- 💻 Experienced in developing frontend and backend applications.
-- 🛒 Built a full-stack e-commerce project called **Radhe-Krishna Nursery**.
-- 🎯 Interested in clean code, professional UI and practical solutions.
-- 🤝 Open to learning, collaboration and development opportunities.
+Hello! I'm **Sachin Tambre**, a developer passionate about building modern, scalable and user-friendly applications.
 
+- 💻 Interested in Full Stack and Backend Development.
+- ⚛️ Working with React.js and modern frontend technologies.
+- ☕ Knowledge of Java, Advanced JDBC, Hibernate and Spring Boot.
+- 🌐 Familiar with Node.js, Express.js and .NET.
+- 🗄️ Working with MySQL and MongoDB.
+- 🚀 Enjoy building practical, real-world applications.
+- 📚 Always learning and improving my development skills.
+- 🤝 Interested in collaboration and new opportunities.
 ---
 
 ## 🛠️ Tech Stack
@@ -66,31 +69,35 @@ Building practical, responsive and user-friendly web applications.
 
 ---
 
-## 🌟 Featured Projects
+## 🚀 Featured Projects
 
 ### 🪴 Radhe-Krishna Nursery
 
-A full-stack e-commerce application for an online nursery business.
+A full-stack e-commerce platform developed for an online nursery business.
 
-**Features include:**
+**Key Features**
 - Product catalogue and category management
-- Customer authentication and account management
+- Customer registration and authentication
 - Shopping cart and wishlist
 - Razorpay payment integration
-- Order management and shipment tracking
+- Customer account management
 - Admin dashboard and inventory management
+- Order management and live shipment tracking
+- Order cancellation and refund handling
 
 **Technologies:** React.js, Node.js, Express.js, MongoDB, Razorpay
 
 ### 📝 TextUtil-React
 
-A React-based text utility application.
+A React-based text utility application designed to provide useful text transformation features through an interactive interface.
 
-- Text transformation utilities
-- Interactive user interface
-- Responsive design
+**Technologies:** React.js, JavaScript, HTML5, CSS3
 
-**Technologies:** React.js, JavaScript, CSS
+[![View Repository](https://img.shields.io/badge/View%20Repository-TextUtil--React-2ea44f?style=for-the-badge&logo=github)](https://github.com/sachintambre/TextUtil-React)
+
+---
+
+**More projects coming soon!**
 
 [![View TextUtil-React](https://img.shields.io/badge/View_Project-TextUtil--React-2ea44f?style=for-the-badge&logo=github)](https://github.com/sachintambre/TextUtil-React)
 
